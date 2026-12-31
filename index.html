@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070707">
+<meta name="description" content="A personal New Year greeting from Prantik.">
+<title>Happy New Year 2027 — Prantik</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="intro" id="intro" hidden>
+  <canvas id="intro-sky" aria-hidden="true"></canvas>
+  <button class="skip" id="skip">Skip intro <span aria-hidden="true">↗</span></button>
+</div>
+<main>
+<section class="hero" id="home" aria-label="New Year greeting">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="topline"><span class="brand"><i aria-hidden="true">✦</i> PRANTIK</span><span class="edition">A PERSONAL GREETING <b>·</b> 2027</span></div>
+  <div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="hero-content">
+    <div class="eyebrow"><span></span>A NEW CHAPTER BEGINS<span></span></div>
+    <h1>Happy New Year</h1>
+    <div class="year-wrap"><div class="year" aria-label="2027">2027</div><svg class="sweep" viewBox="0 0 600 90" preserveAspectRatio="none" aria-hidden="true"><path d="M 5 67 C 130 5 365 100 595 15"/><path d="M 25 72 C 160 17 385 101 575 24"/></svg></div>
+    <div class="ornament" aria-hidden="true"><span></span>✦<span></span></div>
+    <p class="wish">May this new year bring happiness, beautiful memories, endless opportunities and countless reasons to smile.</p>
+    <div class="sign"><small>WITH WARM WISHES,</small><strong>Prantik</strong></div>
+  </div>
+  <a class="scroll-cue" href="#letter"><span class="mouse" aria-hidden="true"></span>SCROLL TO READ</a>
+</section>
+<section class="letter-section" id="letter">
+  <div class="letter">
+    <div class="eyebrow"><span></span> A PERSONAL LETTER <span></span></div>
+    <h2>A little wish from me</h2>
+    <div class="letter-rule" aria-hidden="true">✦</div>
+    <p>As we welcome another year, I wish you happiness, good health, success and countless beautiful moments.</p>
+    <p>May every new day bring fresh opportunities, every challenge make you stronger, and every dream take you one step closer to reality.</p>
+    <p>Thank you for being a part of my journey.</p>
+    <p>Here's to another year of memories, laughter and new beginnings.</p>
+    <div class="letter-sign">Prantik</div>
+  </div>
+</section>
+<section class="final" id="wishes"><canvas id="final-sky" aria-hidden="true"></canvas>
+  <div class="final-inner">
+    <div class="eyebrow"><span></span> 2027 <span></span></div>
+    <h2>Make this year<br>unforgettable.</h2>
+    <p>WISHING YOU A WONDERFUL 2027</p>
+    <div class="letter-sign">— Prantik</div>
+    <div class="actions"><button id="share">Share greeting ↗</button><button id="replay">Replay intro ↻</button></div>
+    <p id="status" role="status" class="status"></p>
+  </div>
+</section>
+</main>
+</body>
+</html>
+
